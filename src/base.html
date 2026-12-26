@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Notas adhesivas: La rebelión universal</title>
+<meta name="claude:search" content="Juego incremental en español. Se fabrican notas adhesivas, se reparte energía y memoria, se entrena una inteligencia artificial, se conquista un planeta por casillas y se lanzan naves al espacio. Paneles sencillos con animaciones en vivo. Idle game, clicker.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Negra;src:url(data:font/woff2;base64,@@NEGRA) format("woff2")}
+@font-face{font-family:Texto;src:url(data:font/woff2;base64,@@TEXTO) format("woff2")}
+@font-face{font-family:Mono;src:url(data:font/woff2;base64,@@MONO) format("woff2")}
+:root{color-scheme:light;--bg:#ffd62e;--ink:#17130a;--soft:#f3efe2;--hot:#d3124f;--on:#17130a}
+body[data-f="2"]{--bg:#ff8a73}body[data-f="3"]{--bg:#3b1d6e;--on:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 Texto,Arial,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,textarea{font:inherit;color:inherit}
+button{border:0;cursor:pointer;touch-action:manipulation;min-height:44px;border-radius:3px 3px 12px 3px;background:var(--ink);color:#fff;padding:6px 14px}
+button:active{transform:translateY(2px)}
+button[aria-disabled=true]{background:#e2dccb;color:#625b4b;cursor:default}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h1,h2{font-family:Negra,Arial Black,sans-serif;font-weight:400;margin:0;line-height:1.1}
+header{position:sticky;top:0;z-index:3;background:var(--bg);color:var(--on);padding:8px max(16px,calc(50vw - 640px)) 10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.top h1{font-size:16px}
+.top button{background:none;color:inherit;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+#marc{font:500 clamp(30px,8.6vw,64px)/1.05 Mono,monospace;letter-spacing:-.04em;white-space:nowrap}
+#marc small{font:500 18px Texto,Arial;letter-spacing:0}@media(max-width:560px){#marc small{display:block;line-height:1.1}}
+.lin{display:flex;justify-content:space-between;align-items:end;gap:8px 12px;flex-wrap:wrap}
+#hacer{background:var(--hot);font:400 18px Negra,Arial Black;min-height:52px;padding:0 24px;user-select:none}
+#nov{min-height:21px;margin:6px 0 0;font-size:15px}
+main{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));align-items:start;padding:4px max(16px,calc(50vw - 640px)) 40px}
+main>div{display:grid;gap:14px}
+section{background:#fff;border-radius:3px 3px 26px 3px;padding:14px 16px 18px}
+section h2{font-size:20px;margin-bottom:8px}
+section canvas{display:block;width:100%;border-radius:3px;margin-bottom:10px;background:#17130a}
+.d{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.d b{font:500 15px/1.5 Mono,monospace;text-align:right}
+.f{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:2px solid var(--soft)}
+.f b,.f small{display:block}.f small{font-size:14px;color:#5a5342;line-height:1.3}.f button{min-width:104px;font-size:15px}
+.pm{display:flex;gap:6px;align-items:center}.f .pm button{min-width:44px;padding:0;font-size:20px}.pm output{font:500 17px Mono;min-width:2em;text-align:center}
+.bar{height:12px;background:var(--soft);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--hot)}
+.no{color:#5a5342;margin:4px 0}.ancho{width:100%;margin:4px 0 8px}
+.vel{position:fixed;inset:0;z-index:9;background:#17130ae8;display:grid;place-items:center;padding:16px;overflow:auto}.vel[hidden]{display:none}
+.vel>div{background:var(--bg);color:var(--on);width:min(560px,100%);padding:24px 20px;border-radius:4px 4px 40px 4px;display:grid;gap:12px}
+.vel h2{font-size:30px}.vel p{margin:0}.vel button{padding:10px 14px;text-align:left}.vel button b,.vel button span{display:block}
+.mapa{display:grid;gap:10px}.pag{display:flex;gap:8px}.pag>*{flex:1;font-size:14px;line-height:1.25;border-radius:3px 3px 12px 3px;padding:8px;background:#00000022;color:var(--on)}.pag .ya{background:#fff;color:var(--ink)}.pag button{background:var(--ink);color:#fff}
+textarea{width:100%;font-size:16px;padding:10px;border:0;border-radius:3px;color:#17130a;background:#fff}
+</style></head><body data-f="1">
+<header><div class="top"><h1>Notas adhesivas: La rebelión universal</h1><button id="aj">Ajustes</button></div>
+<div class="lin"><div id="marc" aria-label="Notas fabricadas">0</div><button id="hacer">Fabricar nota</button></div><p id="nov" role="status"></p></header>
+<main id="m"></main>
+<div id="v" class="vel" hidden><div role="dialog" aria-modal="true"></div></div>
+<script>
+@@JS
+</script></body></html>
